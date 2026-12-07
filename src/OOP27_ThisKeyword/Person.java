@@ -11,7 +11,7 @@ public class Person
     }
     Person(String name, String hairColor, int age)
     {
-        this(name, age);//keyword
+        this(name, age);//keyword to call current class instance variable
         this.hairColor = hairColor;
     }
     void display()
