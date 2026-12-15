@@ -2,7 +2,7 @@
 package LabOnline;
 import java.util.Scanner;
 
-public class Practice1
+public class BinaryZero
 {
     public static void main(String[] args)
     {

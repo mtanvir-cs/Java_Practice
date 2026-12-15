@@ -1,7 +1,7 @@
 package LabOnline;
 import java.util.Scanner;
 
-public class Practice3
+public class neonNumber
 {
     public static void main(String[] args)
     {
@@ -9,29 +9,20 @@ public class Practice3
         System.out.println("Enter a Number: ");
         int n = sc.nextInt();
 
-        int temp = n;
-        int digit = 0;
-        while (temp > 0)
-        {
-            digit++;
-            temp = temp / 10;
-        }
-        temp = n;
+        int temp = n * n;
         int sum = 0;
-        int pos = digit;
         while (temp > 0)
         {
             int rem = temp % 10;
-            sum = sum + (int) Math.pow(rem, pos);
-            pos--;
+            sum = sum + rem;
             temp = temp / 10;
         }
         if (sum == n)
         {
-            System.out.println("Disarium Number");
+            System.out.println("Neon Number");
         } else
         {
-            System.out.println("Not Disarium Number");
+            System.out.println("Not a Neon Number");
         }
     }
 }

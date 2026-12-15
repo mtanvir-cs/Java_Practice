@@ -1,7 +1,7 @@
 package LabOnline;
 import java.util.Scanner;
 
-public class Practice2
+public class OctalEven
 {
     public static void main(String[] args)
     {

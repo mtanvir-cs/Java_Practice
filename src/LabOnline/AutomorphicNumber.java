@@ -1,7 +1,7 @@
 package LabOnline;
 import java.util.Scanner;
 
-public class Practice7
+public class AutomorphicNumber
 {
     public static void main(String[] args)
     {
