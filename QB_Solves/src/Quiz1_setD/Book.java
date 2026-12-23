@@ -1,4 +1,4 @@
-package QB_Solve;
+package Quiz1_setD;
 public class Book
 {
     int id;
